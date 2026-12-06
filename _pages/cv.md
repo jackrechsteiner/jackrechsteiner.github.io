@@ -82,7 +82,7 @@ Awards
 University and Academic Service
 ======
 
-* Panelist for the Linguistics Society of America's [A Queer Kind of Resilience: Perspectives from LGBTQ+ Linguists](https://www.lsadc.org/ev_calendar_day.asp?date=10/27/2026%204:00:00%20PM&eventid=165) webinar: October 27, 2026
+* Panelist for the Linguistic Society of America's [A Queer Kind of Resilience: Perspectives from LGBTQ+ Linguists](https://www.lsadc.org/ev_calendar_day.asp?date=10/27/2026%204:00:00%20PM&eventid=165) webinar: October 27, 2026
 * Mentor for the Linguistic Society of America's [Committee on LGBTQ+ [Z] Issues in Linguistics](https://www.lsadc.org/AF_MemberCommittee.asp?committeeid=14) Advising & Mentoring Program: August 2026 to Present
 * Graduate Student Representative for the University of Pittsburgh [Linguistics Department](https://www.linguistics.pitt.edu/) Faculty Meetings: September 2024 to Present
 * Webmaster for the University of Pittsburgh [Arts & Sciences Graduate Student Organization](https://asgso.pitt.edu/): November 2023 to Present
