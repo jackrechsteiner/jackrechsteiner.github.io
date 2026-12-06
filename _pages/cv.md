@@ -86,7 +86,8 @@ University and Academic Service
 * Mentor for the Linguistic Society of America's [Committee on LGBTQ+ [Z] Issues in Linguistics](https://www.lsadc.org/AF_MemberCommittee.asp?committeeid=14) Advising & Mentoring Program: August 2026 to Present
 * Graduate Student Representative for the University of Pittsburgh [Linguistics Department](https://www.linguistics.pitt.edu/) Faculty Meetings: September 2024 to Present
 * Webmaster for the University of Pittsburgh [Arts & Sciences Graduate Student Organization](https://asgso.pitt.edu/): November 2023 to Present
-* Chair for the University of Pittsburgh [Arts & Sciences Graduate Student Organization](https://asgso.pitt.edu/) Summer Research Grants Committee: April 2024 to June 2024
+* Chair for the University of Pittsburgh [Arts & Sciences Graduate Student Organization](https://asgso.pitt.edu/) Summer Research Grants Committee: Summer 2024; Summer 2026
+* Judge for the University of Pittsburgh [Arts & Sciences Graduate Student Organization](https://asgso.pitt.edu/) Grad Expo: Spring 2024; Spring 2026
 * Judge for the 24th University [Undergraduate Research and Arts Forum](https://urca.msu.edu/uuraf) at Michigan State University: April 2022
 * Graduate-Undergraduate Liaison for [MSU Linguistics Society](https://msulinguists.weebly.com/): 2021 to 2022
 
